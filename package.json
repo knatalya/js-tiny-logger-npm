@@ -1,0 +1,16 @@
+{
+  "name": "tiny-logger-pretty",
+  "version": "1.0.0",
+  "description": "Tiny color logger without dependencies",
+  "main": "index.js",
+  "keywords": [
+    "logger",
+    "logging",
+    "console",
+    "color",
+    "tiny"
+  ],
+  "author": "Kaukenova Natalia",
+  "license": "MIT",
+  "type": "commonjs"
+}
