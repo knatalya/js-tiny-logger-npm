@@ -2,6 +2,9 @@
 
 Tiny color logger without dependencies.
 
+## Install
+Copy file logger.js and connect him.
+
 ## Usage
 
 ```js
@@ -18,4 +21,5 @@ logger.warn("Low disk space");
 logger.error("Database failed");
 logger.debug("Debugging details");
 ```
+
 
