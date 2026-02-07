@@ -2,21 +2,20 @@
 
 Tiny color logger without dependencies.
 
-## Install
-
-```bash
-npm i tiny-logger-pretty
-```
-
 ## Usage
 
 ```js
-const { createLogger } = require("tiny-logger-pretty");
+const { createLogger } = require("./logger");
 
-const log = createLogger({
-  transport: "both",
-  filePath: "logs/app.log",
+// Консольный логгер
+const logger = createLogger({
+  level: "debug",
+  transport: "console",
 });
 
-log.info("Hello");
+logger.info("Server started");
+logger.warn("Low disk space");
+logger.error("Database failed");
+logger.debug("Debugging details");
 ```
+
